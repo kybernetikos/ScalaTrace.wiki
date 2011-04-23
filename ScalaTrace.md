@@ -16,4 +16,4 @@ There's lots that could be done from adding more shapes and kinds of lighting to
 
 ## Contact
 
-You can contact me at ![my email address](https://github.com/kybernetikos/Javathcript/raw/gh-pages/webcontent/mail.png).
+You can contact me at ![my email address](https://github.com/kybernetikos/Javathcript/raw/gh-pages/webcontent/mail.png) or by sending me a message [on github](https://github.com/inbox/new/kybernetikos).
