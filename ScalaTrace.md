@@ -1,0 +1,1 @@
+ScalaTrace is a simple raytracer written as a way of learning scala.
