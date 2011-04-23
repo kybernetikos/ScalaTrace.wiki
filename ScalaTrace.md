@@ -1,5 +1,9 @@
 ScalaTrace is a simple raytracer written as a way for me to learn Scala.  I used the book [Programming in Scala](http://www.artima.com/shop/programming_in_scala_2ed) and the many helpful resources in the documentation section of the [Scala Page](http://www.scala-lang.org/).
 
+## Checking out
 
+If you have eclipse with scala-ide and eGit installed, you should be able to check the project out by doing import 'Projects from Git', click Clone... and filling in the url git://github.com/kybernetikos/ScalaTrace.git.  Use the 'New projects' wizard, and import as a Scala project.
 
-It reads the scene in a simple ascii format from `Scene.txt` and renders it to a window and a file `image.png`.
+## Running
+
+You can run the raytracer by running RayTracer.scala as a scala application.  It will pop up a window showing the final image, and also write the image to a file: `image.png`.  The data for drawing the scene is read from a text file `Scene.txt`.
