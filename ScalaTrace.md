@@ -6,4 +6,6 @@ If you have eclipse with [scala-ide](http://www.scala-ide.org/) and [eGit](http:
 
 ## Running
 
-You can run the raytracer by running RayTracer.scala as a scala application.  It will pop up a window showing the final image, and also write the image to a file: `image.png`.  The data for drawing the scene is read from a text file `Scene.txt`.
+You can run the raytracer by running `RayTracer.scala` as a scala application.  It will pop up a window showing the final image, and also write the image to a file: `image.png`.  The data for drawing the scene is read from a text file `Scene.txt`.
+
+The format generally consists of the object name (e.g. `raytracer.light.PositionalLight` or `raytracer.shapes.Sphere`) and then a comma separated list of data points needed to create the object.  These are usually vectors, points or colours and so often occur in groups of threes.  If you want to be sure what they all mean, you'll need to look in the `fromElements` method in the object.
