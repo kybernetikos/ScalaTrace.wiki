@@ -2,7 +2,7 @@ ScalaTrace is a simple raytracer written as a way for me to learn Scala.  I used
 
 ## Checking out
 
-If you have eclipse with scala-ide and eGit installed, you should be able to check the project out by doing import 'Projects from Git', click Clone... and filling in the url git://github.com/kybernetikos/ScalaTrace.git.  Use the 'New projects' wizard, and import as a Scala project.
+If you have eclipse with scala-ide and eGit installed, you should be able to check the project out by doing import 'Projects from Git', click Clone... and filling in the url `git://github.com/kybernetikos/ScalaTrace.git`.  Use the 'New projects' wizard, and import as a Scala project.
 
 ## Running
 
