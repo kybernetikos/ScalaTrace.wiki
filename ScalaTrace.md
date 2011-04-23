@@ -13,7 +13,3 @@ The format generally consists of the object name (e.g. `raytracer.light.Position
 ## Future
 
 There's lots that could be done from adding more shapes and kinds of lighting to adding rays with jitter, and more advanced materials.  I don't expect to do anymore work on this project now since it's given me a good way of getting to grips with Scala, but who knows...
-
-## Contact
-
-You can contact me by email at [[/kybernetikos/Javathcript/raw/gh-pages/webcontent/mail.png]]
