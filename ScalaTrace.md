@@ -1,5 +1,7 @@
 ScalaTrace is a simple raytracer written as a way for me to learn Scala.  I used the book [Programming in Scala](http://www.artima.com/shop/programming_in_scala_2ed) and the many helpful resources in the documentation section of the [Scala Page](http://www.scala-lang.org/).  I wrote it for fun over two days and in order to explore some of the features of Scala (hence the extensive use of operator overloading, the low level of test coverage and the not excessive concern with code quality :-).  Since I'm still just learning scala, it's quite possible I've not made the best use of various features, or didn't know about a feature that would have made my life easier.  Feel free to educate me if you know a better way of doing something.
 
+![Rendered Image](https://raw.githubusercontent.com/kybernetikos/ScalaTrace/master/image.png)
+
 ## Checking out
 
 If you have eclipse with [scala-ide](http://www.scala-ide.org/) and [eGit](http://www.eclipse.org/egit/) installed ([this](https://npascut1.wordpress.com/2011/03/10/eclipseandgit/) is a helpful guide to getting eGit working with github), you should be able to check the project out by doing import 'Projects from Git', click Clone... and filling in the url `git://github.com/kybernetikos/ScalaTrace.git`.  Use the 'New projects' wizard, and import as a Scala project.
